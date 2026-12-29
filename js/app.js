@@ -352,7 +352,7 @@ function renderDesktopMegaNav() {
           <div class="nav-cat-item relative h-full flex items-center">
             <button class="mega-cat-pick hover:text-[var(--primary)] transition py-2 ${state.selectedCategoryId === c1.id ? 'text-[var(--primary)]' : ''}" data-cat-id="${c1.id}">${c1.name}</button>
             ${l2.length ? `
-              <div class="mega-menu fixed left-0 right-0 top-[108px] mx-auto max-w-[1440px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/70 dark:border-slate-800/70 shadow-2xl rounded-b-2xl p-6 z-50 grid grid-cols-4 gap-6 normal-case font-normal">
+              <div class="mega-menu fixed left-0 right-0 top-[108px] mx-auto max-w-[1440px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl rounded-b-2xl p-6 z-50 grid grid-cols-4 gap-6 normal-case font-normal">
                 <div class="col-span-3 grid grid-cols-3 gap-5">
                   ${l2.map(c2 => {
                     const l3 = cats.filter(c => c.level === 3 && c.parent_id === c2.id);

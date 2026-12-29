@@ -4,8 +4,8 @@
 // OR connect directly inside Admin Panel -> Central Brain.
 // ============================================================================
 export const SUPABASE_CONFIG = {
-  url: 'https://wzskqehevsiswvvambqw.supabase.co',
-  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind6c2txZWhldnNpc3d2dmFtYnF3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyODA4NDcsImV4cCI6MjExMzg1Njg0N30.tNedJcE-SRH2hxxho7o9TFX8LoZaeX25TsvPW0_m11Q'
+  url: 'https://lulbwzsjzniulvomknfb.supabase.co',
+  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx1bGJ3enNqem5pdWx2b21rbmZiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1MTg5ODMsImV4cCI6MjExNDA5NDk4M30.U3UCAKGPGo4nxPgEDh5GP8s3OzqatyXqp5HKY1gPiDc'
 };
 
 export const CURRENCIES = [
